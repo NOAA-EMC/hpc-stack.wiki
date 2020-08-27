@@ -1,1 +1,1 @@
-Welcome to the hpc-stack wiki!
+HPC-Stack is a hierarchical installation of EMC infrastructure for running their workflows and models. This stack is maintained by the NCEP libraries group. You can either install this stack in your personal work area (follow the instructions in the README) or use the centrally maintained stacks on the different platforms that NCEP libraries team supports. 
