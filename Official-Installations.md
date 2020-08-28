@@ -2,20 +2,19 @@ Official installations of hpc-stack can be found on NOAA HPC platforms.
 
 hpc-stack uses a hierarchical module structure that starts with a generic `hpc` metamodule that then reveal specific compilers, MPI builds, and libraries.
 
-
-For any particular stack you start with 
+For any particular stack you start with:
 
 1. `module use \<location of stack listed below\>`
 
 2. `module avail` 
 
-This will then show you hpc/1.0.0
+This will then show `hpc/1.0.0`
 
 3. `module load hpc/1.0.0`
 
 4. `module avail` 
 
-This will show you the compiler options that this stack has been built with
+This will show the compiler options that this stack has been built with
 
 5. Now you proceed to load the modules that you need for your system
 
