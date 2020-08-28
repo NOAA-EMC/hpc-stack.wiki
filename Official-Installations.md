@@ -16,7 +16,7 @@ This will then show `hpc/1.0.0`
 
 This will show the compiler/version combinations that this stack has been built with
 
-5. Pick a compiler/version combination such as `hpc-intel/18.0.5.274`
+5. Pick a compiler/version combination such as `module load hpc-intel/18.0.5.274`
 
 This will load the respective compiler module for you
 
