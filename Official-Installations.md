@@ -18,7 +18,7 @@ This will show the compiler/version combinations that this stack has been built 
 
 5. Pick a compiler/version combination such as `module load hpc-intel/18.0.5.274`
 
-This will load the respective compiler module for you
+This will load the respective compiler module and reveal libraries built with that compiler
 
 6. Load any necessary modules
 
