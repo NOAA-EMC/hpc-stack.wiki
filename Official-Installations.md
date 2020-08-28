@@ -18,7 +18,7 @@ This will show the compiler options that this stack has been built with
 
 5. Now proceed to load any necessary modules
 
-Note that the libraries that have been built using MPI will be shown when you load the MPI stack.
+Note that the libraries that have been built using MPI will be shown when the MPI stack is loaded.
 
 
 ## Hera
