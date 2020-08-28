@@ -18,6 +18,8 @@ This will show the compiler/version combinations that this stack has been built 
 
 5. Pick a compiler/version combination such as `hpc-intel/18.0.5.274`
 
+This will load the respective compiler module for you
+
 6. Load any necessary modules
 
 Note that the libraries that have been built using MPI will be shown when the MPI stack is loaded.
