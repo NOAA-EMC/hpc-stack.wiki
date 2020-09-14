@@ -8,7 +8,7 @@ Any particular stack starts with:
 
 2. `module avail` 
 
-This will then show `hpc/1.0.0`
+This will then show `hpc/x.y.z`
 
 3. `module load hpc/1.0.0`
 
