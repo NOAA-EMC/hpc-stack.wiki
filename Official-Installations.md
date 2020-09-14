@@ -28,9 +28,11 @@ Note that the libraries that have been built using MPI will be shown when the MP
 ## Hera
 ```
 module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/modulefiles/stack
-```
+```New version for testing
+module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/v1.0.0-beta1/modulefiles/stack
 
 ## Orion
 ```
 module use /apps/contrib/NCEP/libs/modulefiles/stack
-```
+```New version for testing
+module use /apps/contrib/NCEP/libs/hpc-stack/v1.0.0-beta1/modulefiles/stack
