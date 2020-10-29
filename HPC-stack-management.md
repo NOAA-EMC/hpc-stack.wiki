@@ -38,7 +38,7 @@ development works are ready to release. The tagged release version must be froze
 installations. Before the tag is made, fully testing is required to prevent any risk in release. The tag or 
 called the release version is for the prod use.  
 
-
+```
 ## Session 2: Installation management
 ```
 The management of installations must consider the major situations in support operations and research. As 
@@ -74,6 +74,7 @@ only, and should be changed only under certain circumstances outlined below, onc
 applications and modulefiles are under the libs directory. The hpc-stack package and log files are kept in the 
 src directory.
 
+```
 ## Scenario 1 
 ```
 - The hpc-stack repository has been updated on GitHub: This could be because the build or module file structure of existing libraries has been changed, and/or new libraries have been introduced to the stack. In all these cases the hpc-stack goes through the development and test stages. And once those stages are passed, the develop branch is tagged for a new release. . A new release with a version corresponding to the hpc-stack repository release tag is installed on all the platforms. Once the new release is installed on all platforms a general announcement message is sent to all developers. The old versions in the official area will be removed in due time  with adequate warnings. The official installation needs to be set as read only mode to prevent any occasional changes to be made on it. 
