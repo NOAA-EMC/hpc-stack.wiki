@@ -1,7 +1,5 @@
 ## HPC-stack management
 ```
-
-
 The NCEPLIBS and associated library software will be managed through the HPC-stack package. The repository will be located at
 https://github.com/NOAA-EMC/hpc-stack
 HPC-Stack is a hierarchical installation of EMC infrastructure for running their workflows and models. This stack is maintained by the NCEP libraries group.  This will provide you with a hierarchical list of modules and options that you can then follow to load the specific libraries needed for your work.
