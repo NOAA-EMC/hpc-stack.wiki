@@ -13,26 +13,26 @@ The HPC-stack will be the only official library installation tool on the differe
 team supports. The development works performed should follow a series of orders. 
 
 ## Development
-```
+
 The development work will be conducted in a feature branch or a personal fork. Once the development is finished, 
 the feature branch must be fully tested by the developer before starting a pull request to merge back to the 
 develop branch. 
 
 ## Code review and merge
-```
+
 The pull request must go through the code review process before back to the develop branch. The code review process 
 includes two criterions. One is gaining approval by at least one code reviewer. The second is the pull request must 
 pass the CI test before merging into the develop.
 
 ## Bug fix
-```
+
 The bug fix to the develop branch needs to go through the procedure to pass the code-review process. Bug fixes 
 addressing small issues including typo error, link error, documentation changes etc. and major changes associated
 with code must be treated in the same way as the major development work. That requires at least one approval from
  a code-reviewer and pass the CI test before merging back to the develop branch.
 
 ## Version control
-```
+
 The Hpc-stack in the develop branch needs to be tagged and given a new version number, when the accumulated 
 development works are ready to release. The tagged release version must be frozen and reproducible in 
 installations. Before the tag is made, fully testing is required to prevent any risk in release. The tag or 
@@ -47,7 +47,7 @@ introduce updates, add new libraries or new builds or changes to things. test is
 where the build is placed and tested across all our software. 
 
 ## Development
-```
+
 In the EMC working environment, the works start from distributed development in each group. The feedback 
 on libraries usually focused on the changes and development in one or a few libraries in a single development 
 group. E.g the prep group, the changes mainly on the bufr,or sometimes w3emc. Land group may require 
@@ -61,14 +61,14 @@ The development stack should not be installed in the official area. It can be in
 updates/changes to the hpc-stack repository, these should be brought back into develop and tagged with a beta tag
 
 ## Test
-```
+
 The new version of hpc-stack can be put into the test stage. The testing version of hpc-stack is installed in a 
 sandbox for general testing, and announced to the developers to test. Based on the user feedback, necessary 
 fixes can be made to the develop branch. Unless a general agreement from all EMC major applications is gained,
  the testing stage cannot pass.
 
 ## Official/Prod
-```
+
 Official library stacks should not be changed without general announcement. The stack once created should be read 
 only, and should be changed only under certain circumstances outlined below, once the testing stage passes. The 
 applications and modulefiles are under the libs directory. The hpc-stack package and log files are kept in the 
