@@ -1,11 +1,13 @@
-HPC-stack management
+## HPC-stack management
+```
 
 
 The NCEPLIBS and associated library software will be managed through the HPC-stack package. The repository will be located at
 https://github.com/NOAA-EMC/hpc-stack
 HPC-Stack is a hierarchical installation of EMC infrastructure for running their workflows and models. This stack is maintained by the NCEP libraries group.  This will provide you with a hierarchical list of modules and options that you can then follow to load the specific libraries needed for your work.
 
-Session 1: Repository management
+## Session 1: Repository management
+```
 The HPC-stack will be the only official library installation tool on the different platforms that NCEP libraries team supports. The development works performed should follow a series of orders. 
 
 Development
@@ -21,7 +23,8 @@ Version control
 The Hpc-stack in the develop branch needs to be tagged and given a new version number, when the accumulated development works are ready to release. The tagged release version must be frozen and reproducible in installations. Before the tag is made, fully testing is required to prevent any risk in release. The tag or called the release version is for the prod use.  
 
 
-Session 2: Installation management
+## Session 2: Installation management
+```
 The management of installations must consider the major situations in support operations and research. As Arun suggested three scenarios; prod, dev and test.  prod is what is left unchanged. dev is where we introduce updates, add new libraries or new builds or changes to things. test is the intermediate place where the build is placed and tested across all our software. 
 
 Development
