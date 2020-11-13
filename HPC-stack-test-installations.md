@@ -1,19 +1,26 @@
 All HPC-stack test versions are installed on:
 
-Hera:
+## Hera:
+```
 module use /scratch2/NCEPDEV/nwprod/hpc-stack/test/modulefiles/stack
+```
 
-Jet:
+## Jet:
+```
 module use /mnt/lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/test/hpc-stack/modulefiles/stack
+```
 
-Dell:
-
+## Dell:
+```
 module use /usrx/local/nceplibs/dev/hpc-stack/test/hpc-stack/modulefiles/stack
+```
 
-WCOSS2:
+## WCOSS2:
+```
 module use /lfs/h2/emc/nceplibs/noscrub/hpc-stack/test/noaa/modulefiles/stack
-
-Orion:
+```
+## Orion:
+```
 module use /apps/contrib/NCEP/test/hpc-stack-nco/modulefiles/stack
-
+```
 
