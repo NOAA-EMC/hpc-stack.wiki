@@ -10,7 +10,7 @@ Any particular stack starts with:
 
 This will then show `hpc/x.y.z`
 
-3. `module load hpc/1.0.0`
+3. `module load hpc/1.1.0`
 
 4. `module avail` 
 
@@ -32,7 +32,7 @@ module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
 
 ## Orion
 ```
-module use /apps/contrib/NCEP/libs/hpc-stack/v1.0.0-beta1/modulefiles/stack
+module use /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack
 ```
 
 ## WCOSS-dell
@@ -42,5 +42,5 @@ module use /usrx/local/nceplibs/dev/hpc-stack/libs/hpc-stack/modulefiles/stack
 
 ## Jet
 ```
-module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/v1.0.0-beta1/modulefiles/stack
+module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack
 ```
