@@ -27,7 +27,7 @@ Note that the libraries that have been built using MPI will be shown when the MP
 
 ## Hera
 ```
-module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/v1.0.0-beta1/modulefiles/stack
+module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
 ```
 
 ## Orion
@@ -37,7 +37,7 @@ module use /apps/contrib/NCEP/libs/hpc-stack/v1.0.0-beta1/modulefiles/stack
 
 ## WCOSS-dell
 ```
-module use /usrx/local/nceplibs/dev/hpc-stack/libs/hpc-stack/v1.0.0-beta1/modulefiles/stack
+module use /usrx/local/nceplibs/dev/hpc-stack/libs/hpc-stack/modulefiles/stack
 ```
 
 ## Jet
