@@ -35,7 +35,7 @@ module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
 module use /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack
 ```
 
-## WCOSS-dell
+## WCOSS-Dell
 ```
 module use /usrx/local/nceplibs/dev/hpc-stack/libs/hpc-stack/modulefiles/stack
 ```
