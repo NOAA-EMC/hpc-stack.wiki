@@ -17,7 +17,7 @@ module use /usrx/local/nceplibs/dev/hpc-stack/test/hpc-stack/modulefiles/stack
 
 ## WCOSS2:
 ```
-module use /lfs/h2/emc/nceplibs/noscrub/hpc-stack/test/noaa/modulefiles/stack
+module use /lfs/h2/emc/nceplibs/noscrub/hpc-stack/test/v1.1.0/modulefiles/stack
 ```
 ## Orion:
 ```
