@@ -57,5 +57,5 @@ module use /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.1.0/modulefiles/stack
 
 ## WCOSS-2
 ```
-module use /lfs/h1/emc/nceplibs/noscrub/hpc-stack/libs/v1.1.0/modulefiles/stack
+module use /lfs/h1/emc/nceplibs/noscrub/hpc-stack/libs/hpc-stack/modulefiles/stack
 ```
