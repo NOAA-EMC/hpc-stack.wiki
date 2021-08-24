@@ -2,7 +2,7 @@ All HPC-stack test versions are installed on:
 
 ## Hera:
 ```
-module use /scratch2/NCEPDEV/nwprod/hpc-stack/test/modulefiles/stack
+module use /scratch2/NCEPDEV/nwprod/hpc-stack/test/hpc-stack/modulefiles/stack
 ```
 
 ## Jet:
