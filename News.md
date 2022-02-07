@@ -1,4 +1,4 @@
-=================Feb 3, 2022===============
+=====================Feb 3, 2022==============================
 
 We are going to be doing a major library clean up on HERA so please read the following
 
@@ -16,7 +16,8 @@ ALL OF THESE ACTIONS WILL HAPPEN ON MARCH 31st. PLEASE TAKE ANY CORRECTIVE ACTiO
 Arun Chawla                                                            
 
 
-=======================================================Dec 2021=============================================
+===================================Dec 2021================================
+
 The following intermediate ESMF libraries are planned to be gradually removed on the UFS tie-1 platforms.
 
 8_1_0_beta_snapshot_27        8_1_0_beta_snapshot_36        8_1_0_beta_snapshot_47        
