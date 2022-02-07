@@ -15,7 +15,7 @@
 
 
 
-====================================Feb 3, 2022===============================================
+=================Feb 3, 2022===============
 We are going to be doing a major library clean up on HERA so please read the following
 
 1. We will be deleting the NCEPLIBS directory under nwprod. This is an old unsupported installation and all modeling systems should move to hpc-stack. To use hpc-stack please see the instructions at 
