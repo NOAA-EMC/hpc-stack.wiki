@@ -47,7 +47,7 @@ module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack
 
 ## Gaea
 ```
-module use /lustre/f2/pdata/esrl/gsd/ufs/hpc-stack-v1.1.0/modulefiles/stack
+module use /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack
 ```
 
 ## Cheyenne
