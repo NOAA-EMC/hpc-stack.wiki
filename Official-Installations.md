@@ -47,6 +47,7 @@ module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack
 
 ## Gaea
 ```
+source /lustre/f2/pdata/esrl/gsd/contrib/lua-5.1.4.9/init/init_lmod.sh
 module use /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack
 ```
 
