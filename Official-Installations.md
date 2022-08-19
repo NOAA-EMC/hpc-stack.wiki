@@ -32,7 +32,7 @@ module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
 
 ## Orion
 ```
-module use /apps/contrib/NCEP/libs/hpc-stack/modulefiles/stack
+module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack/modulefiles/stack
 ```
 
 ## WCOSS-Dell
