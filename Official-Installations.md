@@ -10,7 +10,7 @@ Any particular stack starts with:
 
 This will then show `hpc/x.y.z`
 
-3. `module load hpc/1.1.0`
+3. `module load hpc`
 
 4. `module avail` 
 
