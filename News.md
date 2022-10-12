@@ -1,3 +1,13 @@
+=====================10/11/2022=============================
+we have modified the modulefiles of two installations on Hera to get multi-versions of netcdf working fine.
+---------------changes---------------
+comment out the automatic load of netcdf default modules in the modulefiles of parallel version of wgrib2/2.0.8 (default version) and ncio/1.1.0 (default version).
+---------------Impacts---------------
+No more automatic loading of netcdf when loading these libs.  Users have to load the specific versions of netcdf lib before loading these libs.
+---------------background---------------
+Background: netcdf and hdf5 libs have stopped on netcdf/4.7.4 and hdf5/1.0.6 for a long time. Now some developers are leading the tests of netcdf/4.9.0 and hdf5/1.12.2. Major users are still using old ones. Automatic loadings in the modulefiles only load defaults.======================================
+Please do the corresponding loadings in your code before using these two libs.
+
 =====================Feb 3, 2022==============================
 
 We are going to be doing a major library clean up on HERA so please read the following
