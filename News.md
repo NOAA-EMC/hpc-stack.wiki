@@ -8,7 +8,7 @@ comment out the automatic load of netcdf default modules in the modulefiles of p
 
 ---------------Impacts---------------
 
-No more automatic loading of netcdf when loading these libs.  Users have to load the specific versions of netcdf lib before loading these libs.
+No more automatic loading of netcdf when loading these libs.  Users have to load the specific versions of netcdf lib (or hdf5) before loading these libs.
 
 ---------------background---------------
 
