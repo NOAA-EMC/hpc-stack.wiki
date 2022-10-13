@@ -4,7 +4,7 @@ we have modified the modulefiles of two installations on Hera to get multi-vers
 
 ---------------changes---------------
 
-comment out the automatic load of netcdf default modules in the modulefiles of parallel version of wgrib2/2.0.8 (default version) and ncio/1.1.0 (default version).
+comment out the automatic load of netcdf default modules in the modulefiles of parallel version of wgrib2/2.0.8 (default version), ncio/1.1.0 (default version), and nccmp/1.8.9.0. comment out of automatic load of hdf5 in netcdf.
 
 ---------------Impacts---------------
 
