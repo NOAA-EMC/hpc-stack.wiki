@@ -1,5 +1,6 @@
 =====================11/30/2022=============================
-NCEP EMC has passed part of maintenance and machine support responsibility to EPIC.
+
+NCEP EMC has passed part of maintenance and machine support responsibilities to EPIC.
 In the past several months, EPIC has gradually reinstalled all libs into its locations on following machines:
 Orion, Jet, Gaea, Cheyenne, and Hera.
 Please access these libs through:
