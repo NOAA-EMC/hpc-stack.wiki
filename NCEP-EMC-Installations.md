@@ -1,4 +1,5 @@
 Official installations of hpc-stack can be found on NOAA HPC platforms. 
+EMC installations only in supporting global_workflow development on Hera, orion and wcoss2 after 2022.
 
 hpc-stack uses a hierarchical module structure that starts with a generic `hpc` metamodule that then reveal specific compilers, MPI builds, and libraries.
 
@@ -27,36 +28,33 @@ Note that the libraries that have been built using MPI will be shown when the MP
 
 ## Hera
 ```
-module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
+**module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack-gfsv16/modulefiles/stack**
+_module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack_
 ```
 
 ## Orion
 ```
-module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack/modulefiles/stack
-```
-
-## WCOSS-Dell
-```
-module use /usrx/local/nceplibs/dev/hpc-stack/libs/hpc-stack/modulefiles/stack
+**module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack-gfsv16/modulefiles/stack**
+_module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack/modulefiles/stack_
 ```
 
 ## Jet
 ```
-module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack
+_module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack_
 ```
 
 ## Gaea
 ```
-source /lustre/f2/pdata/esrl/gsd/contrib/lua-5.1.4.9/init/init_lmod.sh
-module use /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack
+_source /lustre/f2/pdata/esrl/gsd/contrib/lua-5.1.4.9/init/init_lmod.sh_
+_module use /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack_
 ```
 
 ## Cheyenne
 ```
-module use /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.1.0/modulefiles/stack
+_module use /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.1.0/modulefiles/stack_
 ```
 
 ## WCOSS-2 (Acorn only)
 ```
-module use /lfs/h1/emc/nceplibs/noscrub/hpc-stack/libs/hpc-stack/modulefiles/stack
+**module use /lfs/h1/emc/nceplibs/noscrub/hpc-stack/libs/hpc-stack/modulefiles/stack**
 ```
