@@ -1,4 +1,4 @@
-In order to transit to spack-stack for library installations, we put installations on following places for test and feedbacks:
+In order to transit to spack-stack for library installations, we put installations on following places on Acorn for test and feedbacks:
 
 module use /lfs/h1/emc/nceplibs/noscrub/hpc-stack/test/spack-stack/envs/ufs-weather-model-static/install/modulefiles/intel/19.1.3.304
 module use /lfs/h1/emc/nceplibs/noscrub/hpc-stack/test/spack-stack/envs/ufs-weather-model-static/install/modulefiles/cray-mpich/8.1.9/intel/19.1.3.304
