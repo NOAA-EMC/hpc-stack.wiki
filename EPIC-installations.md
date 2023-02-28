@@ -22,8 +22,8 @@ module use /lustre/f2/dev/role.epic/contrib/hpc-stack/src-intel-2021.3.0_noarch/
 
 ## cheyenne:
 ```
-module use /glade/work/epicufsrt/GMTB/tools/intel/2022.1/hpc-stack-v1.2.0_6eb6/modulefiles/stack
-module use /glade/work/epicufsrt/GMTB/tools/gnu/10.1.0/hpc-stack-v1.2.0/modulefiles/stack
+module use /glade/work/epicufsrt/contrib/hpc-stack/intel2022.1/modulefiles/stack
+module use /glade/work/epicufsrt/contrib/hpc-stack/gnu10.1.0/modulefiles/stack
 ```
 ## Orion:
 ```
