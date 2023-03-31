@@ -16,15 +16,15 @@ fms/2022.01
 hdf5/1.10.6        
 mapl/2.22.0       (D)    
 netcdf-fortran/4.5.4    
-parallelio/2.5.7
-hdf5@1.14.0
-netcdf-c@4.9.1
-netcdf-c@4.9.2
-netcdf-fortran@4.6.0
-netcdf-cxx4@4.3.1
-parallelio@2.5.10
-esmf@8.4.1
-mapl@2.35.2
+parallelio/2.5.7        
+hdf5@1.14.0        
+netcdf-c@4.9.1        
+netcdf-c@4.9.2        
+netcdf-fortran@4.6.0        
+netcdf-cxx4@4.3.1        
+parallelio@2.5.10        
+esmf@8.4.1        
+mapl@2.35.2        
 
 bacio/2.4.1         
 ecbuild/3.6.5    
@@ -44,10 +44,9 @@ jasper/2.0.25
 libpng/1.6.37    
 sp/2.3.3             
 stack-python/3.8.6        
-yafyaml/0.5.1
-gsi-ncdiag/1.0.0
-nccmp@1.9.0.1
-
+yafyaml/0.5.1        
+gsi-ncdiag/1.0.0        
+nccmp@1.9.0.1        
 ***
 
 ==============================
