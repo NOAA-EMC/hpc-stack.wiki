@@ -29,29 +29,29 @@ Note that the libraries that have been built using MPI will be shown when the MP
 ## Hera
 ```
 **module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack-gfsv16/modulefiles/stack**
-_module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack_
+(This one is Frozen, passed to EPIC for further installation) _module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack_
 ```
 
 ## Orion
 ```
 **module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack-gfsv16/modulefiles/stack**
-_module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack/modulefiles/stack_
+(This one is Frozen, passed to EPIC for further installation)_module use /apps/contrib/NCEP/hpc-stack/libs/hpc-stack/modulefiles/stack_
 ```
 
 ## Jet
 ```
-_module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack_
+(This one is Frozen, passed to EPIC for further installation)_module use /lfs4/HFIP/hfv3gfs/nwprod/hpc-stack/libs/modulefiles/stack_
 ```
 
 ## Gaea
 ```
-_source /lustre/f2/pdata/esrl/gsd/contrib/lua-5.1.4.9/init/init_lmod.sh_
-_module use /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack_
+(This one is Frozen, passed to EPIC for further installation)_source /lustre/f2/pdata/esrl/gsd/contrib/lua-5.1.4.9/init/init_lmod.sh_
+(This one is Frozen, passed to EPIC for further installation)_module use /lustre/f2/pdata/ncep_shared/hpc-stack/modulefiles/stack_
 ```
 
 ## Cheyenne
 ```
-_module use /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.1.0/modulefiles/stack_
+(This one is Frozen, passed to EPIC for further installation)_module use /glade/p/ral/jntp/GMTB/tools/hpc-stack-v1.1.0/modulefiles/stack_
 ```
 
 ## WCOSS-2 (Acorn only)
